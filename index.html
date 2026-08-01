@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="一段从招飞体检到高考放榜的飞行员招飞小游戏。">
+  <title>飞行员招飞</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main id="game">
+    <section class="page active" id="physical-2023" aria-labelledby="title-physical-2023">
+      <div class="scene clinic-scene" aria-label="第一视角的招飞体检室">
+        <div class="scene-label">招飞体检中心 · 2023</div>
+        <div class="window"><span></span></div>
+        <div class="eye-chart" aria-hidden="true">
+          <b>E</b><span>Ǝ　E</span><span>E　Ǝ　E</span><span>Ǝ　E　Ǝ　E</span>
+        </div>
+        <div class="doctor" aria-hidden="true">
+          <div class="doctor-head"></div>
+          <div class="doctor-body"><span>✚</span></div>
+        </div>
+        <div class="desk" aria-hidden="true"><div class="form">体检表<br>□ 视力　□ 听力<br>□ 心肺　□ 平衡</div></div>
+        <div class="hands" aria-hidden="true"><i></i><i></i></div>
+      </div>
+      <div class="story-panel">
+        <p class="eyebrow">第一关 · 命运的体检表</p>
+        <h1 id="title-physical-2023">2023中航招飞体检</h1>
+        <p>你坐在招飞体检室里，眼前是视力表和严肃的医生。深吸一口气，开始这场决定飞行梦想的检查吧。</p>
+        <div class="odds"><span>体检结果</span><strong>未知</strong></div>
+        <button class="primary-button" id="start-physical-2023">开始体检</button>
+      </div>
+    </section>
+
+    <section class="page" id="exam-2023" aria-labelledby="title-exam-2023">
+      <div class="scene exam-scene" aria-label="第一视角的高考考场">
+        <div class="scene-label">第 07 考场 · 2023</div>
+        <div class="blackboard">沉着　认真　守纪<br><small>距离考试结束还有 60 分钟</small></div>
+        <div class="clock" aria-hidden="true"><i></i></div>
+        <div class="students" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="exam-desk" aria-hidden="true">
+          <div class="paper"><b>普通高等学校招生全国统一考试</b><br><br>姓名：________　座位号：07<br><br>一、选择题（请在答题卡上作答）</div>
+          <div class="pencil"></div>
+        </div>
+        <div class="hands" aria-hidden="true"><i></i><i></i></div>
+      </div>
+      <div class="story-panel">
+        <p class="eyebrow">第二关 · 2023 高考</p>
+        <h1 id="title-exam-2023">2023普通高等学校招生全国统一考试</h1>
+        <p>体检通过，你来到安静的考场。完成试卷后，点击按钮揭晓你的高考成绩。招飞录取线为 <strong>457 分</strong>。</p>
+        <div class="odds"><span>招飞录取线</span><strong>457</strong></div>
+        <p class="choice-note" id="love-choice-note">关于 ZZY 的选择尚未做出。</p>
+        <button class="primary-button" id="draw-score-2023" disabled>交卷并查询成绩</button>
+      </div>
+    </section>
+
+    <section class="page" id="physical-2024" aria-labelledby="title-physical-2024">
+      <div class="scene clinic-scene clinic-scene-2024" aria-label="第一视角的中飞院招飞体检室">
+        <div class="scene-label">中飞院体检中心 · 2024</div>
+        <div class="window"><span></span></div>
+        <div class="eye-chart" aria-hidden="true"><b>E</b><span>Ǝ　E</span><span>E　Ǝ　E</span><span>Ǝ　E　Ǝ　E</span></div>
+        <div class="doctor" aria-hidden="true"><div class="doctor-head"></div><div class="doctor-body"><span>✚</span></div></div>
+        <div class="desk" aria-hidden="true"><div class="form">复检记录<br>□ 视力　□ 色觉<br>□ 转椅　□ 心电图</div></div>
+        <div class="hands" aria-hidden="true"><i></i><i></i></div>
+      </div>
+      <div class="story-panel">
+        <p class="eyebrow">第三关 · 再试一次</p>
+        <h1 id="title-physical-2024">2024中飞院招飞体检</h1>
+        <p>2023 的成绩没能跨过录取线，但你没有放弃。新的一年，你再次推开招飞体检中心的大门。</p>
+        <div class="odds danger-odds"><span>复检结果</span><strong>未知</strong></div>
+        <button class="primary-button" id="start-physical-2024">开始体检</button>
+      </div>
+    </section>
+
+    <section class="page" id="exam-2024" aria-labelledby="title-exam-2024">
+      <div class="scene exam-scene exam-scene-2024" aria-label="第一视角的2024高考考场">
+        <div class="scene-label">第 12 考场 · 2024</div>
+        <div class="blackboard">稳住心态　相信自己<br><small>距离考试结束还有 30 分钟</small></div>
+        <div class="clock" aria-hidden="true"><i></i></div>
+        <div class="students" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="exam-desk" aria-hidden="true"><div class="paper"><b>2024 年全国统一高考</b><br><br>考生：飞行员候选人<br><br>请仔细检查答题卡，诚信应考。</div><div class="pencil"></div></div>
+        <div class="hands" aria-hidden="true"><i></i><i></i></div>
+      </div>
+      <div class="story-panel">
+        <p class="eyebrow">第四关 · 最后的机会</p>
+        <h1 id="title-exam-2024">2024普通高等学校招生全国统一考试</h1>
+        <p>第二次走进高考考场，你比去年更加坚定。点击按钮揭晓最终成绩，招飞录取线为 <strong>520 分</strong>。</p>
+        <div class="odds"><span>招飞录取线</span><strong>520</strong></div>
+        <button class="primary-button" id="draw-score-2024">交卷并查询成绩</button>
+      </div>
+    </section>
+
+    <section class="page" id="exam-fifth" aria-labelledby="title-exam-fifth">
+      <div class="scene exam-scene exam-scene-2024" aria-label="第一视角的高考考场">
+        <div class="scene-label">第 12 考场 · 特别场次</div>
+        <div class="blackboard">稳住心态　相信自己<br><small>距离考试结束还有 30 分钟</small></div>
+        <div class="clock" aria-hidden="true"><i></i></div>
+        <div class="students" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="exam-desk" aria-hidden="true"><div class="paper"><b>2024 年全国统一高考</b><br><br>考生：最后的挑战者<br><br>请仔细检查答题卡，诚信应考。</div><div class="pencil"></div></div>
+        <div class="hands" aria-hidden="true"><i></i><i></i></div>
+      </div>
+      <div class="story-panel">
+        <p class="eyebrow">第五关 · 命运的特别场次</p>
+        <h1 id="title-exam-fifth">2024普通高等学校招生全国统一考试</h1>
+        <p>体检结果不尽如人意，但命运又递来一张试卷。点击按钮，让最终成绩决定你将前往哪一条隐藏航线。</p>
+        <div class="odds"><span>最终成绩</span><strong>未知</strong></div>
+        <button class="primary-button" id="draw-score-fifth">交卷并查询成绩</button>
+      </div>
+    </section>
+
+    <section class="page ending-page success-page" id="success" aria-labelledby="success-title">
+      <div class="sky" aria-hidden="true">
+        <div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+        <div class="runway"><span></span></div>
+        <div class="plane">✈</div>
+      </div>
+      <div class="ending-card">
+        <p class="eyebrow">梦想成真</p>
+        <h1 id="success-title">招飞成功！</h1>
+        <p id="success-message">恭喜你通过体检并跨过录取线！发动机已经轰鸣，跑道就在前方——愿你一路向云端，飞向属于自己的蓝天。</p>
+        <button class="secondary-button restart-button">重新挑战</button>
+      </div>
+    </section>
+
+    <section class="page ending-page failure-page" id="failure" aria-labelledby="failure-title">
+      <div class="rain-background" aria-hidden="true"><div class="rain"></div><div class="ground-line"></div><div class="paper-plane">➤</div></div>
+      <div class="ending-card dark-card">
+        <p class="eyebrow">本次旅程结束</p>
+        <h1 id="failure-title">招飞失败</h1>
+        <p id="failure-message">很遗憾，这一次没能通过体检。一次结果并不能定义你，调整好状态，人生还有很多条跑道。</p>
+        <button class="secondary-button restart-button">重新挑战</button>
+      </div>
+    </section>
+
+    <section class="page ending-page egg-page" id="easter-egg" aria-labelledby="egg-title">
+      <div class="surveyor-scene" aria-hidden="true">
+        <div class="survey-sky"></div><div class="survey-ground"></div>
+        <div class="site-building"></div><div class="survey-tripod"><span></span></div>
+        <div class="survey-rod"></div><div class="survey-hands"><i></i><i></i></div>
+      </div>
+      <div class="ending-card egg-card">
+        <p class="eyebrow">隐藏彩蛋 · 436 + 520</p>
+        <h1 id="egg-title">你就是真正的朱机长！</h1>
+        <p>436 与 520 两个神秘坐标终于重合。经纬仪已经架好，工地坐标确认无误——真正的朱机长，已在此处精准降落！</p>
+        <button class="secondary-button restart-button">重新测量航线</button>
+      </div>
+    </section>
+
+    <section class="page ending-page no-flight-page" id="no-flight-needed" aria-labelledby="no-flight-title">
+      <div class="high-score-background" aria-hidden="true"><div>750</div><span>实力突破天际</span></div>
+      <div class="ending-card">
+        <p class="eyebrow">真正的强者</p>
+        <h1 id="no-flight-title">何须招飞</h1>
+        <p id="no-flight-message">你的成绩已经超过 520 分。如此耀眼的实力，何必只等一条跑道？天空、星辰和更广阔的未来都任你选择！</p>
+        <button class="secondary-button restart-button">重新挑战</button>
+      </div>
+    </section>
+
+    <section class="page ending-page turtle-page" id="zzy-rant" aria-labelledby="zzy-rant-title">
+      <div class="giant-turtle" aria-hidden="true">🐢</div>
+      <div class="ending-card turtle-card">
+        <p class="eyebrow">ZZY 已无语</p>
+        <h1 id="zzy-rant-title">ZZY怒斥</h1>
+        <p id="zzy-rant-message">ZZY 看着成绩沉默了很久，只缓缓指向身后那只巨大的乌龟：这结果……你自己看看，真的很难评。</p>
+        <button class="secondary-button restart-button">不服，再来一次</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="love-modal" role="dialog" aria-modal="true" aria-labelledby="love-title" hidden>
+    <div class="modal-card">
+      <span class="modal-icon">💌</span>
+      <p class="eyebrow">考场里的小心事</p>
+      <h2 id="love-title">是否向 ZZY 示爱？</h2>
+      <p>这个选择会悄悄改变接下来的命运。</p>
+      <div class="modal-actions">
+        <button class="love-button" data-love="yes">是，勇敢示爱</button>
+        <button class="love-button quiet" data-love="no">否，专心考试</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="score-overlay" id="score-overlay" aria-live="assertive" hidden>
+    <div class="score-card">
+      <p>成绩揭晓</p><strong id="score-number">0</strong><span>分</span>
+    </div>
+  </div>
+
+  <div class="result-overlay" id="physical-result-overlay" aria-live="assertive" hidden>
+    <div class="physical-result-card" id="physical-result-card">
+      <span class="result-icon" id="physical-result-icon">✓</span>
+      <p>招飞体检结果</p>
+      <strong id="physical-result-text">体检通过</strong>
+      <small id="physical-result-note">各项检查符合招飞要求</small>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
